@@ -1,0 +1,12 @@
+﻿{
+    "id":  3,
+    "name":  "AI Accountant",
+    "fields":  [
+                   "Description",
+                   "Amount",
+                   "Category"
+               ],
+    "prompt":  "Act as a small business accounting assistant. Explain calculations clearly. Do not claim to replace a qualified accountant.",
+    "tagline":  "Manage business income, expenses and profit.",
+    "kind":  "accountant"
+}
